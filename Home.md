@@ -1,6 +1,6 @@
 # **PAC-MAN**
 
-Pac-Man was released by Namco in 1980; it is a classic arcade game where players control a yellow Pac-Man that must eat dots and fruits throughout the level while avoiding ghosts in a maze. The difficulty increases with each completed level, and the game's objective is to achieve the highest score possible without falling into enemy traps
+PAC-MAN was released in the year 1980; it is an arcade game where players control a yellow circle, "PAC-MAN," which must eat fruits and dots throughout the level while avoiding ghosts that attempt to catch it. As you progress through the levels, the difficulty increases.
 
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
