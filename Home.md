@@ -11,7 +11,7 @@ PAC-MAN was released in the year 1980; it is an arcade game where players contro
 
 ###  **Bruno Gomez**
 * **Github:** https://github.com/bruno0135
-* **Rol:** 
+* **Rol:** Developer - Level Design
 
 # **Sections Index**
 1. [General Analysis](https://github.com/MrSant8/Pac-Man_UPC/wiki/General-analysis)
