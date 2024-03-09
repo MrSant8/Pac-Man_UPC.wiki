@@ -35,21 +35,44 @@ In the 1980s, there were fewer awards dedicated to video games than there are to
 ###
 
 # Technical profile
-## Hardware 
+### Hardware 
 Most versions of Pac-Man used a Zilog Z80 microprocessor with a speed of approximately 3.072 MHz. This processor was responsible for running the game code and managing general operations. 
 
-## GPU (Graphics Processing Unit) 
+### GPU (Graphics Processing Unit) 
 The original Pac-Man didn't have a dedicated GPU like modern systems have. Instead, it relied on custom graphics circuitry and processors built into the arcade hardware to handle character rendering and maze rendering. 
 
-## Memory 
+### Memory 
 Pac-Man's memory organization includes ROM (read-only memory) for storing the game's code and graphics, and RAM (random access memory) for temporary data storage during gameplay. Exact memory specifications will vary depending on your specific arcade hardware. original resolution 
 The original Pac-Man arcade game had a  screen resolution of 224 x 288 pixels, a relatively low resolution by today's standards, which contributed to the iconic pixelated look of the characters and mazes. 
 
-## Frame rate (FPS) 
+### Frame rate (FPS) 
 Although the original Pac-Man arcade game's frame rate was not explicitly measured or emphasized, hardware limitations and game design ensured that it was fast enough for smooth gameplay (typically around 60 frames per second). ) is thought to have been executed. 
 
-## Input device: 
+### Input device: 
 The Pac-Man chassis featured a simple control interface, including his eight-way joystick for directional input and his one button to start the game. Simplicity of controls was a key element in making Pac-Man accessible to players of all ages. 
 
-## Sound 
+### Sound 
 Pac-Man featured simple but memorable sound effects, such as the iconic "waka waka" sound when Pac-Man eats a dot. The sound was produced by a special sound chip in the arcade cabinet. 
+
+# History of the game
+
+### Original Creators
+Pac-Man was created by  Japanese video game designer Toru Iwatani. He developed the game while working for  Japanese video game company Namco, and the concept for Pac-Man was inspired by the shape of a pizza with a slice removed. 
+
+### Release date
+Pac-Man was first released in Japan in May 1980, and  made its way to North America later that year. The game was a huge success in arcades and quickly became a cultural phenomenon. 
+
+### Hardware
+The original Pac-Man Arcade machines used specific hardware configurations that varied by version and region. Among other things, it was equipped with a Zilog Z80 microprocessor, custom sound processing hardware, and custom graphics circuitry. 
+
+### Version history
+* **The Original Pac-Man (1980):** The iconic yellow Pac-Man navigates mazes, eating dots and avoiding ghosts to get the highest score possible. 
+* **Ms. Pac-Man (1981):** An unauthorized sequel  by Midway Games, Ms. Pac-Man introduced a female protagonist with improved graphics and the addition of a maze, further contributing to the game's popularity.
+* **Pac-Man Plus (1982):** An improved version of the original game with improved gameplay  and changes to the maze layout. 
+* **Junior Pac-Man (1983):** A sequel that introduced larger mazes and  scrolling screens, adding a new level of complexity to the gameplay. 
+* **Super Pac-Man (1982):** Another sequel that introduced larger mazes and new power-ups, changing the gameplay dynamics. 
+* **Pac-Mania (1987):** An isometric 3D  version that revamps the classic gameplay with improved graphics and perspective. 
+* **Pac-Man Championship Edition (2007):** A modern reinterpretation of the classic with updated graphics, new mazes, and innovative game mechanics.
+
+
+
