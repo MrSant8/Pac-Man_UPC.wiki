@@ -1,7 +1,7 @@
 # Workflow of menus
 
 ## Intro 
-
+Here we can see the main menu of the game, displaying the names of the ghosts, 1-2 players, and the high score.
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/d51062ce-c6f2-46a3-8a5f-69885aaa8f2d)
 
 ### Points
