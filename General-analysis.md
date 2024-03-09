@@ -1,4 +1,3 @@
-# General Analysis
 ## **Genere**
 Pac-Man, released by Namco in 1980, is a classic arcade game that falls under the maze genre. In this iconic game, players control the titular character, Pac-Man, as he navigates through an enclosed maze, munching on dots while avoiding colorful ghosts. The game’s simple yet addictive gameplay, charming characters, and nostalgic appeal have made it an enduring icon of 1980s popular culture
 
@@ -8,8 +7,7 @@ Pac-Man, released by Namco in 1980, is a classic arcade game that falls under th
 3. Pac-Man: Championship Edition 2
 4. Pac-Man Championship Edition DX
 
-
-***
+### 
 
 ## **Pac-Man: Championship Edition**
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/fdaed35d-a977-4f0c-95d6-17637c7278bb)
@@ -33,3 +31,16 @@ Pac-Man's influence goes beyond sales. This title is considered one of his most 
 
 - **Awards:** 
 In the 1980s, there were fewer awards dedicated to video games than there are today, but Pac-Man was praised and recognized for his innovation and contributions to the world of video games. His innovative design, addictive gameplay, and charismatic characters attracted attention and earned him respect from gamers and critics alike. While formal trophies may have been limited at the time, Pac-Man's lasting influence is itself a testament to its importance in  video game history.
+
+###
+
+# Technical profile
+
+### Hardware:
+Pac-Man was originally designed to run on custom-made arcade hardware. The specific specifications varied across different arcade cabinets, but common components included a Zilog Z80 microprocessor, Namco Pac-Man custom sound hardware, and specialized graphics hardware for rendering the game's characters and maze.
+
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/7eb2533b-3c4c-4eb9-89fb-665cf8d1dcb7)
+_URL IMAGE: https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FZilog_Z80&psig=AOvVaw3NwTZgbYLBkSxlGR0PRLBX&ust=1710080574059000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIjSntuw54QDFQAAAAAdAAAAABAE_
+
+
+**`We do not own any information or images added to this wiki; all content has been gathered from the internet. Every piece of content is used and can be used by anyone for non-commercial projects`**
