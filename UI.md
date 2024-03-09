@@ -1,10 +1,9 @@
-# Workflow of menus
-
 ## Intro 
 Here we can see the main menu of the game, displaying the names of the ghosts, 1-2 players, and the high score.
+
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/d51062ce-c6f2-46a3-8a5f-69885aaa8f2d)
 
-### Points
+## Points
 We can observe two points
 1st We will get 10 points each time we eat one of them.
 2nd We will get 50 points each time we eat one of them (Upon obtaining this, we can eat the ghosts when they turn blue).
@@ -27,6 +26,10 @@ If you ran out of lives and the ghosts caught you, an animation would appear, an
 
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/320ea970-80d0-4dbb-9b4c-f281974d5730)
 
+## Type icons
 
+Here we can see various fruit icons that are obtained as you progress through the levels.
 
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/cebe28c4-bb9d-4852-b07e-a7e32fdc867f)
 
+## 
