@@ -15,7 +15,7 @@ PAC-MAN was released in the year 1980; it is an arcade game where players contro
 
 # **Sections Index**
 1. [General Analysis](https://github.com/MrSant8/Pac-Man_UPC/wiki/General-analysis)
-2. Design
-3. UI
-4. Audio
-5. Art
+2. [Design](https://github.com/MrSant8/Pac-Man_UPC/wiki/Design)
+3. [UI](https://github.com/MrSant8/Pac-Man_UPC/wiki/UI)
+4. [Audio](https://github.com/MrSant8/Pac-Man_UPC/wiki/Audio)
+5. [Art](https://github.com/MrSant8/Pac-Man_UPC/wiki/Art)
