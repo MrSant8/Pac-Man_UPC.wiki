@@ -12,25 +12,24 @@ Pac-Man, released by Namco in 1980, is a classic arcade game that falls under th
 ###  **Pac-Man: Championship Edition**
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/fdaed35d-a977-4f0c-95d6-17637c7278bb)
 
-Pac-Man Championship Edition," released in 2007 by Namco Bandai Games, is a modern version of the classic Pac-Man. In this game, players guide Pac-Man through mazes, eating dots, and avoiding ghosts. The unique feature is that, upon clearing one side of the maze, a fruit appears, creating a new challenge on the opposite side.
+"Pac-Man Championship Edition" released in 2007 by Namco Bandai Games, is a modern version of the classic Pac-Man. In this game, players guide Pac-Man through mazes, eating dots, and avoiding ghosts. The unique feature is that, upon clearing one side of the maze, a fruit appears, creating a new challenge on the opposite side.
 
 ### **Pac-Man 99**
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/6d9a13f6-b068-4d0c-81e3-cb95b61ee6d2)
 
-Pac-Man 99 was a maze video game with battle royale elements developed by Arika and published by Bandai Namco Entertainment for the Nintendo Switch. It was released through the Nintendo Switch Online service on April 7, 2021.
-Part of its Pac-Man franchise, its gameplay involves up to 99 players competing simultaneously, similar to Tetris 99. Players control Pac-Man through an enclosed maze, eating dots on the board and avoiding colored ghosts that pursue them. Eating power pellets causes the ghosts to turn blue and become edible; eating ghosts sends enemies called "Jammer Pac-Man" to another opponent in an attempt to slow them down and eliminate them from the game. The game featured paid downloadable content that includes offline play and additional skins, with some based on other Namco games.
+"Pac-Man 99" released in 2021 for the Nintendo Switch, is a maze video game with battle royale elements. Similar to Tetris 99, up to 99 players compete simultaneously, controlling Pac-Man through a maze, eating dots, and avoiding ghosts. Power pellets turn ghosts edible, and players can strategically send "Jammer Pac-Man" to opponents. The game offers paid downloadable content, including offline play and various skins inspired by other Namco games.
 
 
 # Market position 
 
-- **Sales:** 
-Pac-Man was released in May 1980 and quickly became an unprecedented commercial phenomenon. In his first few months in arcades, he sold over 400,000 units, an incredible record at the time. As the Pac-Man trend spread, the game established itself as a legendary game, with over 30 million arcade machines sold in the years following  its release. 
+- **Sale:** 
+Pac-Man made his debut in May 1980 and quickly became an unprecedented commercial sensation. In the first few months after its release in arcades, the game was a remarkable success, selling over 400,000 units,  an incredible record for the time. The Pac-Man trend continued to gain momentum, and in the years following its release, he cemented his status as a legendary game with  30 million arcade machines sold. 
 
 - **Success:** 
-Pac-Man's influence goes beyond sales. This title is considered one of his most important video games in history, setting benchmarks for game design and the entire industry. His influence extends beyond the arcade screen, leaving an indelible mark on pop culture. Pac-Man has inspired numerous adaptations, from television shows to toys, and has been featured in countless musical and film productions. The round, yellow figure of Pac-Man has become a  cultural symbol known worldwide. 
+Pac-Man is considered one of his most important games of all time, setting standards for game design and the entire industry. His influence goes far beyond arcades. Pac-Man has inspired countless animated adaptations, from television appearances to toys, and has also appeared in numerous music and movies. This round yellow Pacman guy is basically a global cultural symbol that everyone knows.
 
 - **Awards:** 
-In the 1980s, there were fewer awards dedicated to video games than there are today, but Pac-Man was praised and recognized for his innovation and contributions to the world of video games. His innovative design, addictive gameplay, and charismatic characters attracted attention and earned him respect from gamers and critics alike. While formal trophies may have been limited at the time, Pac-Man's lasting influence is itself a testament to its importance in  video game history.
+In the 1980s, when video game awards were scarcer than they are today, Pac-Man won praise for its innovation and contribution. Its imaginative design, addictive gameplay, and engaging characters have earned it respect from  gamers and critics alike. Although Pac-Man received limited formal recognition at the time, Pac-Man's lasting influence speaks volumes about its importance in video game history. The game's lasting impact is evidence of its enduring importance.
 
 ###
 
