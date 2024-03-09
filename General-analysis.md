@@ -12,7 +12,7 @@ Pac-Man, released by Namco in 1980, is a classic arcade game that falls under th
 ###  **Pac-Man: Championship Edition**
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/fdaed35d-a977-4f0c-95d6-17637c7278bb)
 
-Is a 2007 maze video game developed and published by Namco Bandai Games for the Xbox 360. It has since appeared on several other platforms, including iOS, Android, and the PlayStation 3 and PlayStation Portable as a PSP mini title available on the PlayStation Store It is an HD reimagining of the original Pac-Man arcade game; players navigate Pac-Man through an enclosed maze, eating pellets and avoiding four ghosts that pursue him. Clearing an entire side of the maze of dots will cause a fruit item to appear, and eating it will cause a new maze to appear on the opposite side.
+Pac-Man Championship Edition," released in 2007 by Namco Bandai Games, is a modern version of the classic Pac-Man. In this game, players guide Pac-Man through mazes, eating dots, and avoiding ghosts. The unique feature is that, upon clearing one side of the maze, a fruit appears, creating a new challenge on the opposite side.
 
 ### **Pac-Man 99**
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/6d9a13f6-b068-4d0c-81e3-cb95b61ee6d2)
