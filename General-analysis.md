@@ -35,30 +35,29 @@ In the 1980s, there were fewer awards dedicated to video games than there are to
 ###
 
 # Technical profile
+## Hardware
+Most versions of Pac-Man used a Zilog Z80 microprocessor running at a speed of approximately 3.072 MHz. This processor was responsible for executing the game code and managing general operations.
 
-### Hardware:
-Pac-Man was originally designed to run on custom-made arcade hardware. The specific specifications varied across different arcade cabinets, but common components included a Zilog Z80 microprocessor, Namco Pac-Man custom sound hardware, and specialized graphics hardware for rendering the game's characters and maze.
+## GPU (Graphics Processing Unit)
+The original Pac-Man did not have a dedicated GPU as seen in modern systems. Instead, it relied on custom graphics circuits and processors integrated into the arcade hardware to handle character rendering and maze display.
 
-### GPU (Graphics Processing Unit):
-The graphics processing in the original Pac-Man was not handled by a dedicated GPU, as we understand modern GPUs. Instead, it relied on custom graphics circuits and processors integrated into the arcade hardware to handle the rendering of characters and the maze.
+## Memory
+Pac-Man's memory organization included ROM (read-only memory) for storing the game's code and graphics, and RAM (random access memory) for temporary data storage during gameplay. Exact memory specifications varied depending on the specific arcade hardware.
 
-### Memory: 
-Pac-Man's memory organization includes both ROM (read-only memory) to store the game's code and graphics, and RAM (random access memory) for temporary data storage during gameplay. Ta. Exact memory specifications will vary depending on your specific arcade hardware. 
+## Original Resolution
+The original Pac-Man arcade game had a relatively low resolution by today's standards, with a screen resolution of 224 x 288 pixels, contributing to the iconic pixelated look of characters and mazes.
 
-### Original resolution: 
-The original Pac-Man arcade game was relatively low resolution by today's standards. The screen resolution was 224 x 288 pixels, contributing to the iconic pixelated look of the characters and mazes. 
+## Frame Rate (FPS)
+The frame rate of the original Pac-Man arcade game wasn't explicitly measured or emphasized, but it likely ran at a sufficient speed for smooth gameplay, typically around 60 frames per second, owing to hardware limitations and game design.
 
-### Frame rate (FPS): 
-The frame rate of the original Pac-Man arcade game was not  measured or emphasized as clearly as it is in modern video games. However,  hardware limitations and game design likely resulted in a frame rate  sufficient for the game to play smoothly, typically running at 60 frames per second. 
+## Input Device:
+The Pac-Man cabinet featured a simple control interface, including an eight-direction joystick for directional input and a single button to start the game. The simplicity of controls was a key element in making Pac-Man accessible to players of all ages.
 
-### Input device: 
-The Pac-Man cabinet featured a simple control interface consisting of a joystick for directional input and his one button to start the game. Easy controls were a key element in making Pac-Man accessible to players of all ages. 
+## Sounds
+Pac-Man featured simple but memorable sound effects, including the iconic "waka waka" sound when Pac-Man ate dots. The sound was produced by a special sound chip in the arcade cabinet.
 
-### Sounds: 
-Pac-Man featured simple but memorable sound effects, including the iconic "waka waka" sound when Pac-Man ate the dots. The sound was produced by a special sound chip in the arcade cabinet.  
+## Controls
+Players used the joystick to guide Pac-Man through the maze. The game featured straightforward controls allowing movement in four directions: up, down, left, and right.
 
-### Controls: 
-Players used the joystick to guide Pac-Man through the maze. The game featured easy controls that allowed the player to move in his four directions: up, down, left, and right. 
-
-### Gameplay: 
-Pac-Man is an action maze chase video game. Players control Pac-Man through a closed maze, eating dots while avoiding his four colored ghosts: Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange). Eating large flashing dots called "power pellets" will temporarily turn the ghost blue, and Pac-Man will receive bonus points if he eats them.
+## Gameplay:
+Pac-Man is an action maze chase video game. Players control Pac-Man through a closed maze, eating dots while avoiding four colored ghosts: Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange). Eating large flashing dots called "power pellets" temporarily turns the ghosts blue, and Pac-Man receives bonus points for eating them.
