@@ -1,6 +1,6 @@
 # **PAC-MAN**
 
-Pac-Man fue lanzado por Namco en 1980, es un clásico juego de arcade en el que los jugadores controlan a un Pac-Man amarillo que debe comer puntos y frutas por el nivel, mientras evita fantasmas en un laberinto. La dificultad aumenta por cada nivel completado y el objetivo es conseguir del juego es tener la mayor puntuación posible sin caer en las trampas enemigas.
+Pac-Man was released by Namco in 1980; it is a classic arcade game where players control a yellow Pac-Man that must eat dots and fruits throughout the level while avoiding ghosts in a maze. The difficulty increases with each completed level, and the game's objective is to achieve the highest score possible without falling into enemy traps
 
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
