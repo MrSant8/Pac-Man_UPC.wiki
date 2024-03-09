@@ -40,7 +40,6 @@ In the 1980s, there were fewer awards dedicated to video games than there are to
 Pac-Man was originally designed to run on custom-made arcade hardware. The specific specifications varied across different arcade cabinets, but common components included a Zilog Z80 microprocessor, Namco Pac-Man custom sound hardware, and specialized graphics hardware for rendering the game's characters and maze.
 
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/7eb2533b-3c4c-4eb9-89fb-665cf8d1dcb7)
-_URL IMAGE: https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FZilog_Z80&psig=AOvVaw3NwTZgbYLBkSxlGR0PRLBX&ust=1710080574059000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIjSntuw54QDFQAAAAAdAAAAABAE_
 
 
 **`We do not own any information or images added to this wiki; all content has been gathered from the internet. Every piece of content is used and can be used by anyone for non-commercial projects`**
