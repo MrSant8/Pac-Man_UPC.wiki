@@ -7,9 +7,15 @@ Pac-Man fue lanzado por Namco en 1980, es un clásico juego de arcade en el que 
 # **Team members**
 ###  **Sergi Santiago**
 * **Github:** https://github.com/MrSant8
-* **Rol:** Developer - QA
+* **Rol:** Developer - QA - Design Level
 
 ###  **Bruno Gomez**
 * **Github:** https://github.com/bruno0135
-* **Rol:** Developer - Design
+* **Rol:** 
 
+# **Sections Index**
+1. General Analysis
+2. Design
+3. UI
+4. Audio
+5. Art
