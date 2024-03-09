@@ -39,8 +39,6 @@ In the 1980s, there were fewer awards dedicated to video games than there are to
 ### Hardware:
 Pac-Man was originally designed to run on custom-made arcade hardware. The specific specifications varied across different arcade cabinets, but common components included a Zilog Z80 microprocessor, Namco Pac-Man custom sound hardware, and specialized graphics hardware for rendering the game's characters and maze.
 
-![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/7eb2533b-3c4c-4eb9-89fb-665cf8d1dcb7)
-
 ### GPU (Graphics Processing Unit):
 The graphics processing in the original Pac-Man was not handled by a dedicated GPU, as we understand modern GPUs. Instead, it relied on custom graphics circuits and processors integrated into the arcade hardware to handle the rendering of characters and the maze.
 
