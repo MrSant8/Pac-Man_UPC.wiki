@@ -14,7 +14,7 @@ Pac-Man fue lanzado por Namco en 1980, es un clásico juego de arcade en el que 
 * **Rol:** 
 
 # **Sections Index**
-1. General Analysis
+1. [General Analysis](https://github.com/MrSant8/Pac-Man_UPC/wiki/General-analysis)
 2. Design
 3. UI
 4. Audio
