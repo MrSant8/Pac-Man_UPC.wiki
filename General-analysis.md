@@ -21,3 +21,15 @@ Is a 2007 maze video game developed and published by Namco Bandai Games for the 
 
 Pac-Man 99 was a maze video game with battle royale elements developed by Arika and published by Bandai Namco Entertainment for the Nintendo Switch. It was released through the Nintendo Switch Online service on April 7, 2021.
 Part of its Pac-Man franchise, its gameplay involves up to 99 players competing simultaneously, similar to Tetris 99. Players control Pac-Man through an enclosed maze, eating dots on the board and avoiding colored ghosts that pursue them. Eating power pellets causes the ghosts to turn blue and become edible; eating ghosts sends enemies called "Jammer Pac-Man" to another opponent in an attempt to slow them down and eliminate them from the game. The game featured paid downloadable content that includes offline play and additional skins, with some based on other Namco games.
+
+
+# Market position 
+
+- **Sales:** 
+Pac-Man was released in May 1980 and quickly became an unprecedented commercial phenomenon. In his first few months in arcades, he sold over 400,000 units, an incredible record at the time. As the Pac-Man trend spread, the game established itself as a legendary game, with over 30 million arcade machines sold in the years following  its release. 
+
+- **Success:** 
+Pac-Man's influence goes beyond sales. This title is considered one of his most important video games in history, setting benchmarks for game design and the entire industry. His influence extends beyond the arcade screen, leaving an indelible mark on pop culture. Pac-Man has inspired numerous adaptations, from television shows to toys, and has been featured in countless musical and film productions. The round, yellow figure of Pac-Man has become a  cultural symbol known worldwide. 
+
+- **Awards:** 
+In the 1980s, there were fewer awards dedicated to video games than there are today, but Pac-Man was praised and recognized for his innovation and contributions to the world of video games. His innovative design, addictive gameplay, and charismatic characters attracted attention and earned him respect from gamers and critics alike. While formal trophies may have been limited at the time, Pac-Man's lasting influence is itself a testament to its importance in  video game history.
