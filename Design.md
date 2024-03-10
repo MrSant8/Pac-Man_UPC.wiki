@@ -15,14 +15,14 @@ The objective of this game is to get the highest score possible eating all the p
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
 
-**Level 2-Advanced Maze**
+### **Level 2-Advanced Maze**
 * Difficulty: Medium.
 * Items: There the sames at the level 1.
 * Enemies: Are the same ghosts but they are fastest and have more strategy, making the 
   level more difficult.
 * Boss: No boss in this level.
 
-**Gameplay Mechanics**
+### **Gameplay Mechanics**
 * Player character: The player have to control Pac-Man, that moves around the maze 
   keeping away the gosts and eating pellets.
 * Non-Player characters: in this case are the four ghosts that they're chasing Pac-Man.
@@ -32,7 +32,7 @@ The objective of this game is to get the highest score possible eating all the p
   with the power pellets.
 
 
-**Controls**
+### **Controls**
 * Movement: Arrows keys (keyboard), directional pad (gamepad).
 * Pause: P key (keyboard), start button (spacebar)
 
