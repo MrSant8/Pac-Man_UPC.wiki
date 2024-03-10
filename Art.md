@@ -4,4 +4,16 @@ Pac-Man, a classic arcade game, has a special place in gaming history. Its nosta
 Concept art for Pac-Man captures the playful and whimsical tone of the game, featuring character designs like Pac-Man and the ghosts, various maze layouts, a vibrant color palette, and animation studies of key gameplay moments. Artists experiment with different expressions, poses, and environments while maintaining the retro aesthetic.
 
 ### Level art
+Analyzing Pac-Man we see that all the things that appears have to been separeted for doing the best design.
+**At the level 1 we can found this elements:**
+* The blue maze with small white pellets.
+* Power pellets (that are biggest), this pellets we can find it in the corners or intersections.
+* Ghosts (Blinky, Pinky, Inky, and Clyde)
+* Pac-Man character
+* Fruit icons
+
+
+
+
+
 
