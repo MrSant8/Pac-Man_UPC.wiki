@@ -1,1 +1,10 @@
-### Design
+## Narrative structure
+***
+In Pac-Man the plot is simple but engaging. The player can control Pac-Man a circular character with appetite for pellets. The game is set in a maze enviroment with pellets, power pellet, fruit, and ghosts. The goal of Pac-Man is eat all the pellets keeping away from the ghosts, if Pac-Man eats a power pellet, he can temporarily chase the ghosts. Each level progress becoming more exciting as maze changes, the ghosts can be faster, and adding new obstacles.
+The objective of this game is to get the highest score possible eating all the pellets and avoid the ghosts.
+
+## Analysis of each level
+***
+
+
+
