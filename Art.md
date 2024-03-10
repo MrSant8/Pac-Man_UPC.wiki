@@ -5,12 +5,21 @@ Concept art for Pac-Man captures the playful and whimsical tone of the game, fea
 
 ### Level art
 Analyzing Pac-Man we see that all the things that appears have to been separeted for doing the best design.
-**At the level 1 we can found this elements:**
+ ## Level 1
 * The blue maze with small white pellets.
 * Power pellets (that are biggest), this pellets we can find it in the corners or intersections.
-* Ghosts (Blinky, Pinky, Inky, and Clyde)
-* Pac-Man character
-* Fruit icons
+* Ghosts (Blinky, Pinky, Inky, and Clyde).
+* Pac-Man character.
+* Fruit icons.
+## Analysis:The first level it's an introduction of the game.In this level the maze is not difficult doing that the players can play easier.
+
+## Level 2
+* Tileset: The second level often introduces slight variations in the maze layout and might include.
+* More complex maze patterns, including dead ends and loops.
+* This level have the same basic elements  as level 1: maze walls, dots, power pellets, ghosts, and Pacman.(But the difficulty increase in this level 
+  making the ghosts more strategically and going fastest.
+
+
 
 
 
