@@ -22,6 +22,9 @@ The objective of this game is to get the highest score possible eating all the p
   level more difficult.
 * Boss: No boss in this level.
 
+![6f436b4e-77fd-4b02-bc7d-ba0195743c19](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/fa0f839d-b98e-4c04-abd9-1e02da6562a3)
+
+
 ### **Gameplay Mechanics**
 * Player character: The player have to control Pac-Man, that moves around the maze 
   keeping away the gosts and eating pellets.
