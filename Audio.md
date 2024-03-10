@@ -2,13 +2,13 @@
 
 ## Music tracks:
 
-* Intro [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_beginning.wav)
-* PacMan Munch
-* Eating Fruit
-* Eating Ghost
-* Extra Man
-* Intermission
-* Death
+* Intro [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_beginning.ogg)
+* PacMan Munch [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_chomp.ogg)
+* Eating Fruit [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_eatfruit.ogg)
+* Eating Ghost [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_eatghost.ogg)
+* Extra Man [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_beginning.ogg)
+* Intermission [▶️](pacman_intermission.ogg)
+* Death [▶️](https://github.com/MrSant8/Pac-Man_UPC/blob/main/Sounds/pacman_death.ogg)
 
 [Sounds Folder](https://github.com/MrSant8/Pac-Man_UPC/tree/main/Sounds)
 
