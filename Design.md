@@ -39,6 +39,8 @@ The objective of this game is to get the highest score possible eating all the p
 * Movement: Arrows keys (keyboard), directional pad (gamepad).
 * Pause: P key (keyboard), start button (spacebar)
 
+Original controler
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/f06921f9-7e9f-4807-8a30-51d22033a41d)
 
 
 
