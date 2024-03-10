@@ -7,6 +7,7 @@ The objective of this game is to get the highest score possible eating all the p
 ***
 Level 1-The Maze
 Difficulty: Easy
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
 
 
