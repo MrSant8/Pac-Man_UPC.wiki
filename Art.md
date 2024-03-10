@@ -11,7 +11,8 @@ Analyzing Pac-Man we see that all the things that appears have to been separeted
 * Ghosts (Blinky, Pinky, Inky, and Clyde).
 * Pac-Man character.
 * Fruit icons.
-## Analysis:The first level it's an introduction of the game.In this level the maze is not difficult doing that the players can play easier.
+## Analysis:
+The first level it's an introduction of the game.In this level the maze is not difficult doing that the players can play easier.
 
 ## Level 2
 * Tileset: The second level often introduces slight variations in the maze layout and might include.
