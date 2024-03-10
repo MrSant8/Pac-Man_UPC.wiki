@@ -25,8 +25,5 @@ The first level it's an introduction of the game.In this level the maze is not d
 ![6f436b4e-77fd-4b02-bc7d-ba0195743c19](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/fa0f839d-b98e-4c04-abd9-1e02da6562a3)
 
 
-## Overall anallysis
-* Pacman's levels and tile sets are visually appealing, fun, and intuitive.
-* The use of simple shapes and bright colors makes the game accessible to players of all ages.
-* The increasing difficulty keeps players interested and encourages them to keep playing to see how far they can go.
+
 
