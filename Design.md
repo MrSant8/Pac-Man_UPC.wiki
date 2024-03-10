@@ -12,6 +12,9 @@ The objective of this game is to get the highest score possible eating all the p
   slowly.
 * Boss: There's no boss in this level.
 
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
+
+
 **Level 2-Advanced Maze**
 * Difficulty: Medium.
 * Items: There the sames at the level 1.
@@ -20,7 +23,6 @@ The objective of this game is to get the highest score possible eating all the p
 * Boss: No boss in this level
 
 
-![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
 
 
