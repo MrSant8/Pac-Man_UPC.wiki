@@ -5,6 +5,8 @@ The objective of this game is to get the highest score possible eating all the p
 
 ## Analysis of each level
 ***
+Level 1-The Maze
+Difficulty: Easy
 
 
 
