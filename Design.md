@@ -20,9 +20,17 @@ The objective of this game is to get the highest score possible eating all the p
 * Items: There the sames at the level 1.
 * Enemies: Are the same ghosts but they are fastest and have more strategy, making the 
   level more difficult.
-* Boss: No boss in this level
+* Boss: No boss in this level.
 
-![image](https://www.google.com/search?sca_esv=d20e253f7d2c7101&sca_upv=1&q=png+level+2+pacman&tbm=isch&source=lnms&sa=X&ved=2ahUKEwirvKekjuqEAxVcg_0HHUp-DM4Q0pQJegQIChAB&cshid=1710088172089574&biw=767&bih=728&dpr=1.25#imgrc=RNcuub8fByXTVM)
+**Gameplay Mechanics**
+* Player character: The player have to control Pac-Man, that moves around the maze 
+  keeping away the gosts and eating pellets.
+* Non-Player characters: in this case are the four ghosts that they're chasing Pac-Man.
+* Room objects: In this game there walls, pellets(are like small balls), power pellets, 
+  fruits and obstacles.
+* Scoring: The points are awarded for eatin the pellets, fruit and eating the ghosts 
+  with the power pellets
+
 
 
 
