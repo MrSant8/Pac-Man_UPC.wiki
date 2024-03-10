@@ -14,6 +14,8 @@ Analyzing Pac-Man we see that all the things that appears have to been separeted
 Analysis:
 The first level it's an introduction of the game.In this level the maze is not difficult doing that the players can play easier.
 
+![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
+
 ## Level 2
 * Tileset: The second level often introduces slight variations in the maze layout and might include.
 * More complex maze patterns, including dead ends and loops.
