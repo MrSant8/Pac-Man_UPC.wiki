@@ -29,8 +29,12 @@ The objective of this game is to get the highest score possible eating all the p
 * Room objects: In this game there walls, pellets(are like small balls), power pellets, 
   fruits and obstacles.
 * Scoring: The points are awarded for eatin the pellets, fruit and eating the ghosts 
-  with the power pellets
+  with the power pellets.
 
+
+**Controls**
+* Movement: Arrows keys (keyboard), directional pad (gamepad).
+* Pause: P key (keyboard), start button (spacebar)
 
 
 
