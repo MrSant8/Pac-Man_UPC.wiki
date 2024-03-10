@@ -5,7 +5,7 @@ The objective of this game is to get the highest score possible eating all the p
 
 ## Analysis of each level
 
-**Level 1-The Maze**
+**# Level 1-The Maze**
 * Difficulty: Easy
 * Item: Pellets, power pellets and fruit for bonus points
 * Enemies: There four ghosts(Blinky, Pinky, Inky and Clyde) at the start they move 
@@ -15,7 +15,7 @@ The objective of this game is to get the highest score possible eating all the p
 ![image](https://github.com/MrSant8/Pac-Man_UPC/assets/92276363/785faaed-57e3-4d96-a71b-0b6569277a4b)
 
 
-**Level 2-Advanced Maze**
+**# Level 2-Advanced Maze**
 * Difficulty: Medium.
 * Items: There the sames at the level 1.
 * Enemies: Are the same ghosts but they are fastest and have more strategy, making the 
