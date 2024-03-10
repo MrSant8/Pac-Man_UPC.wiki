@@ -23,9 +23,8 @@ The first level it's an introduction of the game.In this level the maze is not d
   making the ghosts more strategically and going fastest.
 
 
-
-
-
-
-
+##Overall anallysis
+* Pacman's levels and tile sets are visually appealing, fun, and intuitive.
+* The use of simple shapes and bright colors makes the game accessible to players of all ages.
+* The increasing difficulty keeps players interested and encourages them to keep playing to see how far they can go.
 
